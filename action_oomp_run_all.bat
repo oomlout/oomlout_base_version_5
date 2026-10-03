@@ -7,6 +7,13 @@ echo Running action_make_action_only.py for configured part sources.
 echo Logging errors to %LOG_FILE%.
 echo.
 
+
+@REM  rem delay 6 hours
+@REM  @echo on
+@REM  echo Delaying for 6 hours before starting...
+@REM  timeout /t 21600 /nobreak >nul
+@REM  @echo off
+
 call :run_repo "C:\od\OneDrive\docs\parts"
 
 call :run_repo "C:\od\OneDrive\docs\warehouse_storage_tote"
@@ -17,7 +24,15 @@ call :run_repo "C:\od\OneDrive\docs\household_archive_base"
 
 call :run_repo "C:\od\OneDrive\docs\food_base"
 
+call :run_repo "C:\od\OneDrive\docs\computer_network_base"
+
+
+call :run_repo "C:\od\OneDrive\docs\oomp_location"
+
 call :run_repo "C:\od\OneDrive\docs\computer_base"
+
+
+call :run_repo "C:\od\OneDrive\docs\oomp_appliance"
 
 call :run_repo "C:\od\OneDrive\docs\oomp_bearing"
 
@@ -89,10 +104,16 @@ if not exist "%TARGET_DIR%\action_make_action_only.py" (
     echo action_make_action_only.py not found, skipping.
     exit /b 0
 )
-pushd "%TARGET_DIR%" >nul
+rem Stage 1: make the part source the current working directory.
+cd /d "%TARGET_DIR%"
+if errorlevel 1 (
+    echo [directory_change_failed] %TARGET_DIR%>>"%LOG_FILE%"
+    echo Could not change to target directory, skipping.
+    exit /b 0
+)
+rem Stage 2: run the source-local action script from that directory.
 "C:\Users\aaron\AppData\Local\Programs\Python\Python312\python.exe" action_make_action_only.py
 set "RUN_ERROR=%ERRORLEVEL%"
-popd >nul
 if not "%RUN_ERROR%"=="0" (
     echo [error %RUN_ERROR%] %TARGET_DIR%>>"%LOG_FILE%"
     echo action_make_action_only.py failed with exit code %RUN_ERROR%.
