@@ -7,13 +7,6 @@ echo Running action_make_action_only.py for configured part sources.
 echo Logging errors to %LOG_FILE%.
 echo.
 
-
-@REM  rem delay 6 hours
-@REM  @echo on
-@REM  echo Delaying for 6 hours before starting...
-@REM  timeout /t 21600 /nobreak >nul
-@REM  @echo off
-
 call :run_repo "C:\od\OneDrive\docs\parts"
 
 call :run_repo "C:\od\OneDrive\docs\warehouse_storage_tote"
@@ -24,19 +17,19 @@ call :run_repo "C:\od\OneDrive\docs\household_archive_base"
 
 call :run_repo "C:\od\OneDrive\docs\food_base"
 
-call :run_repo "C:\od\OneDrive\docs\computer_network_base"
-
-
 call :run_repo "C:\od\OneDrive\docs\oomp_location"
 
 call :run_repo "C:\od\OneDrive\docs\computer_base"
 
+call :run_repo "C:\od\OneDrive\docs\computer_network_base"
 
 call :run_repo "C:\od\OneDrive\docs\oomp_appliance"
 
-call :run_repo "C:\od\OneDrive\docs\oomp_bearing"
+call :run_repo "C:\od\OneDrive\docs\oomp_mechanical_coupler"
 
 call :run_repo "C:\od\OneDrive\docs\oomp_category"
+
+call :run_repo "C:\od\OneDrive\docs\oomp_electronic_connector"
 
 call :run_repo "C:\od\OneDrive\docs\oomp_electronic"
 
@@ -48,11 +41,13 @@ call :run_repo "C:\od\OneDrive\docs\oomp_tool"
 
 call :run_repo "C:\od\OneDrive\docs\oomp_packaging"
 
-call :run_repo "C:\gh\oomp_electronic_version_5"
+call :run_repo "C:\gh\oomp_electronic_version_5_only_yaml"
 
-call :run_repo "C:\gh\oomp_hardware_screw_version_5"
+call :run_repo "C:\gh\oomp_hardware_screw_version_5_only_yaml"
 
-call :run_repo "C:\gh\oomp_hardware_bolt_version_5"
+call :run_repo "C:\gh\oomp_hardware_bolt_version_5_only_yaml"
+
+call :run_repo "C:\gh\oomp_electronic_breakout_version"
 
 call :run_repo "C:\gh\oomp_paper_sheet"
 
@@ -74,13 +69,13 @@ call :run_repo "C:\gh\project_base"
 
 call :run_repo "C:\gh\oomlout_oobb_gear_version_5"
 
+call :run_repo "C:\gh\oomp_bearing_version_5"
+
 call :run_repo "C:\gh\oomlout_oobb_part_plate_version_5"
 
 call :run_repo "C:\gh\oomlout_oobb_part_plate_l_version_5"
 
 call :run_repo "C:\od\OneDrive\docs\megacity_mascot"
-
-call :run_repo "C:\od\OneDrive\docs\oomp_mechanical_coupler"
 
 call :run_repo "C:\od\OneDrive\docs\corner_shop_base"
 

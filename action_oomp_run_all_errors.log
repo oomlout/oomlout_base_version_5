@@ -1,3 +1,11 @@
 [missing_script] C:\od\OneDrive\docs\parts\action_make_action_only.py
-[error 1] C:\od\OneDrive\docs\oomp_category
 [missing_dir] C:\od\OneDrive\docs\oomp_electronic
+[missing_dir] C:\gh\oomp_electronic_version_5_only_yaml
+[missing_dir] C:\gh\oomp_hardware_screw_version_5_only_yaml
+[missing_dir] C:\gh\oomp_hardware_bolt_version_5_only_yaml
+[missing_dir] C:\gh\oomp_electronic_breakout_version
+[error 1] C:\gh\oomp_paper_sheet
+[missing_dir] C:\od\OneDrive\docs\project_bolt_packaging
+[missing_script] C:\od\OneDrive\docs\project_bolt_base\action_make_action_only.py
+[missing_dir] C:\od\OneDrive\docs\project_bolt_packaging
+[missing_dir] C:\gh\oomp_bearing_version_5
