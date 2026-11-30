@@ -15,7 +15,7 @@ start python C:\od\OneDrive\docs\oomp_lego_bricklink_store_erp\webserver\app.py
 REM OLD OLD OLD OLD OLD
 
 REM start lego server
-REM start python "D:\oomp_lego\webserver\app.py"
+start python "D:\oomp_lego\webserver\app.py"
 
 REM lego identifier
 REM start C:\od\OneDrive\docs\oomp_lego_part_identification_base\start.bat
